@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Locked Video Player</string>
+    <string name="play">Play</string>
+    <string name="choose_folder">Choose Video Folder</string>
+    <string name="change_folder">Change Folder</string>
+    <string name="no_videos_found">No videos found in selected folder</string>
+    <string name="add_videos_message">Please add videos to the folder or choose a different folder.</string>
+    <string name="plays_all_videos">Plays all videos from the selected folder in random order.</string>
+    <string name="unlock_hint">To stop during playback, press Volume Up + Volume Down together.</string>
+    <string name="skipping_video">Cannot play this video, skipping…</string>
+    <string name="no_playable_videos">Unable to play any videos. Please check your files.</string>
+    <string name="playing_video">Playing %1$d/%2$d</string>
+    <string name="setup_required">Setup Required</string>
+    <string name="setup_message">Please select a folder containing your video files to get started.</string>
+</resources>
