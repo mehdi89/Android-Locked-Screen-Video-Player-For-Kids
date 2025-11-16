@@ -14,7 +14,7 @@ A kiosk-style video player for Android that plays videos from a selected folder 
 
 ## Requirements
 
-- Android 7.0 (API 24) or higher
+- Android 8.0 (API 26) or higher
 - Storage access permission (for video folder)
 
 ## Building the APK
