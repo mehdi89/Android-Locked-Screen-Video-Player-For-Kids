@@ -55,6 +55,17 @@ dependencies {
     // DocumentFile for SAF
     implementation("androidx.documentfile:documentfile:1.0.1")
 
+    // YouTube download library (yt-dlp wrapper)
+    implementation("io.github.junkfood02.youtubedl-android:library:0.15.0")
+    implementation("io.github.junkfood02.youtubedl-android:ffmpeg:0.15.0")
+
+    // RecyclerView for video list
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+
+    // Coroutines for async operations
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
+
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test.ext:junit:1.1.5")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")

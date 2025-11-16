@@ -57,12 +57,31 @@
             android:gravity="center" />
 
         <TextView
+            android:id="@+id/videoCountText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"
+            android:visibility="gone"
+            android:gravity="center" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/manageVideosButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/manage_videos_button"
+            android:textAllCaps="false"
+            android:layout_marginTop="24dp"
+            style="@style/Widget.Material3.Button.OutlinedButton" />
+
+        <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/unlock_hint"
             android:textColor="@color/text_secondary"
             android:textSize="12sp"
-            android:layout_marginTop="48dp"
+            android:layout_marginTop="32dp"
             android:alpha="0.7"
             android:gravity="center" />
 
@@ -72,7 +91,7 @@
             android:layout_height="48dp"
             android:src="@drawable/ic_settings"
             android:background="?android:attr/selectableItemBackgroundBorderless"
-            android:contentDescription="@string/change_folder"
+            android:contentDescription="@string/settings"
             android:layout_gravity="end"
             android:layout_marginTop="16dp"
             android:alpha="0.5" />

@@ -107,9 +107,14 @@ class MainActivity : AppCompatActivity() {
             startPlayback()
         }
 
-        // Home screen - settings button (change folder)
+        // Home screen - manage videos button
+        binding.manageVideosButton.setOnClickListener {
+            startActivity(Intent(this, VideoManagerActivity::class.java))
+        }
+
+        // Home screen - settings button
         binding.settingsButton.setOnClickListener {
-            openFolderPicker()
+            startActivity(Intent(this, SettingsActivity::class.java))
         }
     }
 
@@ -164,9 +169,12 @@ class MainActivity : AppCompatActivity() {
             binding.playButton.isEnabled = false
             binding.statusText.visibility = View.VISIBLE
             binding.statusText.text = getString(R.string.no_videos_found) + "\n" + getString(R.string.add_videos_message)
+            binding.videoCountText.visibility = View.GONE
         } else {
             binding.playButton.isEnabled = true
             binding.statusText.visibility = View.GONE
+            binding.videoCountText.visibility = View.VISIBLE
+            binding.videoCountText.text = getString(R.string.video_count, videos.size)
         }
     }
 
@@ -455,6 +463,9 @@ class MainActivity : AppCompatActivity() {
             enableImmersiveMode()
             // Resume playback if paused
             player?.play()
+        } else if (!isInPlaybackMode && getFolderUri() != null) {
+            // Refresh video count when returning from other activities
+            updateHomeScreenState()
         }
     }
 
